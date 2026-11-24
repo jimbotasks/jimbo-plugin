@@ -1,0 +1,22 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jimbo",
+  "version": "1.0.0",
+  "description": "Your Jimbo to-do list, in your agent: see what's on your plate, take on to-dos, capture follow-ups and report back, asking before your plans change.",
+  "author": {
+    "name": "Jimbo",
+    "url": "https://jimbotasks.com"
+  },
+  "homepage": "https://jimbotasks.com",
+  "repository": "https://github.com/jimbotasks/jimbo-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jimbo",
+    "tasks",
+    "to-do",
+    "todo",
+    "productivity",
+    "planning",
+    "mcp"
+  ]
+}

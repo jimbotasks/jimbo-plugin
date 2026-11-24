@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.jimbotasks/jimbo",
+  "title": "Jimbo",
+  "description": "Your Jimbo to-do list: what's on your plate, to-dos to take on, and work to report back.",
+  "version": "1.0.0",
+  "websiteUrl": "https://jimbotasks.com",
+  "repository": {
+    "url": "https://github.com/jimbotasks/jimbo-plugin",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://jimbotasks.com/mcp"
+    }
+  ],
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/jimbotasks/jimbo-plugin/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ]
+}
