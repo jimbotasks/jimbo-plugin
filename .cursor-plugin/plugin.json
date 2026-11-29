@@ -1,7 +1,7 @@
 {
   "name": "jimbo",
-  "description": "Your Jimbo to-do list, in your agent: see what's on your plate, take on to-dos, capture follow-ups and report back, asking before your plans change.",
-  "version": "1.0.2",
+  "description": "Capture, prioritise, and complete your tasks from all of your AI agents. The to-do list and task planner for people who build.",
+  "version": "1.0.3",
   "author": {
     "name": "Jimbo",
     "url": "https://jimbotasks.com"

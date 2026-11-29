@@ -1,6 +1,6 @@
 # Jimbo
 
-Your Jimbo to-do list, in your agent: see what's on your plate, take on to-dos, capture follow-ups and report back, asking before your plans change.
+Capture, prioritise, and complete your tasks from all of your AI agents. The to-do list and task planner for people who build.
 
 [Jimbo](https://jimbotasks.com) is the calm to-do list for people with a lot on. This plugin connects your AI agent to it, so the agent knows what's on your plate and what's already done, takes on the to-dos you hand it, and reports back in the list you already use.
 

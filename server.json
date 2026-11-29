@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.jimbotasks/jimbo",
   "title": "Jimbo",
-  "description": "Your Jimbo to-do list: what's on your plate, to-dos to take on, and work to report back.",
-  "version": "1.0.2",
+  "description": "Capture, prioritise, and complete your tasks from all of your AI agents.",
+  "version": "1.0.3",
   "websiteUrl": "https://jimbotasks.com",
   "repository": {
     "url": "https://github.com/jimbotasks/jimbo-plugin",
