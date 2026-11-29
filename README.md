@@ -2,7 +2,7 @@
 
 Capture, prioritise, and complete your tasks from all of your AI agents. The to-do list and task planner for people who build.
 
-[Jimbo](https://jimbotasks.com) is the calm to-do list for people with a lot on. This plugin connects your AI agent to it, so the agent knows what's on your plate and what's already done, takes on the to-dos you hand it, and reports back in the list you already use.
+This plugin connects your AI agent to [Jimbo](https://jimbotasks.com), so the agent knows what's on your plate and what's already done, takes on the to-dos you hand it, and reports back in the list you already use.
 
 ## What you get
 
