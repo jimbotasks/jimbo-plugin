@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jimbo",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Your Jimbo to-do list, in your agent: see what's on your plate, take on to-dos, capture follow-ups and report back, asking before your plans change.",
   "author": {
     "name": "Jimbo",
