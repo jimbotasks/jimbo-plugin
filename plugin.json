@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jimbo",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Capture, prioritise, and complete your tasks from all of your AI agents. The to-do list and task planner for people who build.",
   "author": {
     "name": "Jimbo",

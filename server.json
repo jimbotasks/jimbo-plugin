@@ -3,7 +3,7 @@
   "name": "io.github.jimbotasks/jimbo",
   "title": "Jimbo",
   "description": "Capture, prioritise, and complete your tasks from all of your AI agents.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "websiteUrl": "https://jimbotasks.com",
   "repository": {
     "url": "https://github.com/jimbotasks/jimbo-plugin",
